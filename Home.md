@@ -21,25 +21,25 @@ DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
 Nimetään virtuaalikone (1) valitaan tallennus hakemisto (2) ja painetaan Next-painiketta (3). 
 
-# Vaihe 2
+## Vaihe 2
 
 ![image](https://github.com/user-attachments/assets/f207d237-1a27-40b8-970b-a45ef77dd1ad)
 
 Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneiksi (**Generation 2**)
 
-# Vaihe 3
+## Vaihe 3
 
 ![image](https://github.com/user-attachments/assets/e129d44f-4316-4ad1-bd03-846067ec90fb)
 
 Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset.
 
-# Vaihe 4
+## Vaihe 4
 
 ![image](https://github.com/user-attachments/assets/925a15cc-9b31-4ecb-b837-759caabc6799)
 
 Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`-verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikonelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch`-asetus mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä Internettiin.
 
-# Vaihe 5
+## Vaihe 5
 
 ![image](https://github.com/user-attachments/assets/426fd2c0-e092-463a-a4e4-ced963b2ea3b)
 

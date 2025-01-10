@@ -17,4 +17,4 @@ DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
 ![image](https://github.com/user-attachments/assets/c2ecfcf6-8244-46de-a475-6a2653fb84f7)
 
-**Nimetään virtuaalikone (1) valitaan tallennus hakemisto (2) ja painetaan Next-painiketta. (3)**
+**(1)**Nimetään virtuaalikone valitaan tallennus hakemisto (2) ja painetaan Next-painiketta. (3)

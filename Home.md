@@ -55,7 +55,7 @@ Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusm
 
 ## Vaihe 7
 
-Loppu dokumentaatio
+Dokumentaatio
 
 ```
 
@@ -67,6 +67,12 @@ Hard Disk: D:\Hyper-V\HelpDesk2.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso
 
 ```
+# Asetusten korjaaminen
+
+![image](https://github.com/user-attachments/assets/3fd3b4cc-0741-4964-b60c-1b3766fb4351)
+
+![image](https://github.com/user-attachments/assets/bf6d1b74-d2f7-4070-baf0-5e50724c8717)
+
 
 
 

@@ -53,5 +53,20 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin v
 
 Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Asennuksen voi tehdä myös oikealta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4).
 
+## Vaihe 7
+
+Loppu dokumentaatio
+
+```
+
+Name: HelpDesk2
+Generation: Generation 2
+Memory: 4096 MB
+Network: NatSwitch
+Hard Disk: D:\Hyper-V\HelpDesk2.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso
+
+```
+
 
 

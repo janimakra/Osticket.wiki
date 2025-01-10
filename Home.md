@@ -79,3 +79,6 @@ Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netin
 
 
 
+
+
+

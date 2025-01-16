@@ -75,6 +75,8 @@ Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netin
 
 ![image](https://github.com/user-attachments/assets/fd662b09-2dee-4d7e-ac52-db8dc2fa5792)
 
+> :warning: DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti luontivaiheessa.
+
 
 
 
